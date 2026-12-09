@@ -1,0 +1,74 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+.DS_Store
+
+
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Certificates and private keys
+*.pfx
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Credentials
+secrets.json
+credentials.json
+service-account*.json
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# IDE and editor files
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+*.bak
+
+# ==========================================
+# Database backups and dumps
+# ==========================================
+*.dump
+*.backup
+*.bak
+*.sql.gz
+
+# ==========================================
+# Docker local overrides
+# ==========================================
+docker-compose.override.yml
